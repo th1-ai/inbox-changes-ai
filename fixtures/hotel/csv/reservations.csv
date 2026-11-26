@@ -1,0 +1,12 @@
+id,external_ref,status,check_in,check_out,room_type_id,room_type_name,adults,children,source,total,balance,currency,rate_plan,guest_email,guest_first_name,guest_last_name,guest_phone
+RES-1001,MH-48101,confirmed,2026-06-22,2026-06-25,std,Standard Queen,2,2,Direct,567.0,0.0,USD,flexible,priya.nair@example.com,Priya,Nair,+1 555 0111
+RES-1002,MH-48102,confirmed,2026-07-10,2026-07-13,std,Standard Queen,2,0,Direct,647.0,0.0,USD,flexible,marcus.oyelaran@example.com,Marcus,Oyelaran,+1 555 0112
+RES-1003,MH-48103,confirmed,2026-08-14,2026-08-16,dlx,Deluxe King,2,0,Direct,538.0,0.0,USD,flexible,marcus.oyelaran@example.com,Marcus,Oyelaran,+1 555 0112
+RES-1004,MH-48104,confirmed,2026-06-26,2026-06-29,dlx,Deluxe King,2,0,Direct,767.0,0.0,USD,non_refundable,elena.vasquez@example.com,Elena,Vasquez,+1 555 0113
+RES-1005,MH-48105,confirmed,2026-06-05,2026-06-08,std,Standard Queen,1,0,Direct,647.0,0.0,USD,flexible,tom.brennan@example.com,Tom,Brennan,+1 555 0114
+RES-1006,MH-48106,confirmed,2026-06-20,2026-06-22,std,Standard Queen,2,0,Booking.com,418.0,0.0,USD,flexible,sofia.marin@example.com,Sofia,Marin,+1 555 0115
+RES-1007,MH-48107,confirmed,2026-08-20,2026-08-23,dlx,Deluxe King,2,0,Direct,767.0,0.0,USD,advance_purchase,carlos.mendoza@example.com,Carlos,Mendoza,+1 555 0116
+RES-1008,MH-48108,confirmed,2026-07-02,2026-07-05,dlx,Deluxe King,2,0,Direct,767.0,0.0,USD,flexible,greta.lindqvist@example.com,Greta,Lindqvist,+1 555 0117
+RES-1009,MH-48213,confirmed,2026-07-03,2026-07-06,std,Standard Queen,2,2,Direct,647.0,0.0,USD,flexible,priya.nair@example.com,Priya,Nair,+1 555 0111
+RES-1010,MH-50177,confirmed,2026-06-05,2026-06-07,dlx,Deluxe King,2,0,Direct,538.0,0.0,USD,flexible,owen.pritchard@example.com,Owen,Pritchard,+1 555 0118
+RES-1011,MH-49920,confirmed,2026-06-09,2026-06-11,std,Standard Queen,1,0,Direct,378.0,0.0,USD,non_refundable,hugh.bellamy@example.com,Hugh,Bellamy,+1 555 0119

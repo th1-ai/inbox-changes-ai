@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "date_change",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "asks for date change on an existing booking"
+  ]
+}

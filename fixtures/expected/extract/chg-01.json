@@ -1,0 +1,14 @@
+{
+  "request_type": "date_change",
+  "reservation_ref": "MH-48101",
+  "guest_name": "Priya Nair",
+  "current_check_in": "2026-06-22",
+  "new_check_in": "2026-06-24",
+  "new_check_out": "2026-06-27",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "plans moved",
+  "language": "en",
+  "confidence": 0.94
+}

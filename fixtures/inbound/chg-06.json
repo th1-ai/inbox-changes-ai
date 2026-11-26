@@ -1,0 +1,14 @@
+{
+  "id": "chg-06",
+  "thread_id": "thread-06",
+  "message_id": "<chg-06@mail.example.com>",
+  "from": "carlos.mendoza@example.com",
+  "from_name": "Carlos Mendoza",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Entrada temprana el 20 de agosto",
+  "body": "Buenos días,\n\nTengo una reserva del 20 al 23 de agosto. Llegamos en un vuelo de la mañana. ¿Podemos entrar a la habitación a las 11:00?\n\nGracias,\nCarlos Mendoza",
+  "received_at": "2026-06-02T10:55:00-04:00",
+  "folder": "INBOX"
+}

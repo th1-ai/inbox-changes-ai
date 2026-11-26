@@ -1,0 +1,14 @@
+{
+  "id": "chg-03",
+  "thread_id": "thread-03",
+  "message_id": "<chg-03@mail.example.com>",
+  "from": "tom.brennan@example.com",
+  "from_name": "Tom Brennan",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Late check-out on 8 June?",
+  "body": "Good morning,\n\nI check out on 8 June. My flight is in the evening. Could I keep the room until 1 pm?\n\nThanks,\nTom Brennan",
+  "received_at": "2026-06-02T09:40:00-04:00",
+  "folder": "INBOX"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chg-05",
+  "thread_id": "thread-05",
+  "message_id": "<chg-05@mail.example.com>",
+  "from": "marcus.oyelaran@example.com",
+  "from_name": "Marcus Oyelaran",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Add a night to my stay",
+  "body": "Hi,\n\nI would like to add one night to my stay with you. I do not have my booking number with me.\n\nMarcus Oyelaran",
+  "received_at": "2026-06-02T10:30:00-04:00",
+  "folder": "INBOX"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chg-09",
+  "thread_id": "thread-09",
+  "message_id": "<chg-09@mail.example.com>",
+  "from": "jules.carter@example.com",
+  "from_name": "Jules Carter",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Rooms for mid August?",
+  "body": "Hello,\n\nDo you have a room for two adults from 14 to 17 August, and what is the nightly rate?\n\nJules Carter",
+  "received_at": "2026-06-02T11:45:00-04:00",
+  "folder": "INBOX"
+}

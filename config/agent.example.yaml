@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Changes AI ("The Rebooker") settings.
+# `make setup` copies this to config/agent.yaml. Edit that copy.
+#
+# The agent reads change requests by email (date change, cancellation, late
+# check-out, early check-in, room change, name change), checks your policy first,
+# and drafts the reply. It never sends on its own.
+# ---------------------------------------------------------------------------
+
+# This agent reads the mailbox and the PMS. It never talks to chat.
+systems_used: [pms, email]
+
+# Guest-facing sends are locked to `draft` in the whole Inbox Engine pack.
+# `send` is refused with one readable line (see tools/engine.py check_config).
+autonomy: draft
+actions:
+  guest_reply: draft      # draft only
+  pms_change: draft       # approved by a person, then applied by `review.py send` in live mode
+
+# Where the policy lives. Required. `make doctor` checks it.
+policy_file: knowledge/change-policy.yaml
+
+# Below this extract confidence an item always goes to a person.
+confidence_threshold: 0.80
+
+# --- intake: how work arrives (handoff contract inbox-handoff/1) -----------
+intake:
+  mode: auto              # auto | handoff | imap
+  gate_confidence: 0.80   # imap mode: the gate must be at least this sure the email is ours
+
+handoff:
+  dir: ../inbox-handoff   # shared folder; a relative path starts at the repo root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# Mailboxes the agent reads in imap mode. An empty env_prefix reads the plain
+# variables (EMAIL_ADDRESS, EMAIL_PASSWORD, IMAP_HOST ...). A prefix such as
+# "RES_" reads RES_EMAIL_ADDRESS, RES_EMAIL_PASSWORD, RES_IMAP_HOST ... and
+# never falls back to the plain ones.
+mailboxes:
+  - name: reservations
+    address: reservations@example.com
+    env_prefix: ""
+
+# OTA notices are machine mail on purpose: these sender domains are never
+# dropped by the auto-mail prefilter.
+ota:
+  sender_domains: [booking.com, expedia.com]
+
+# When the new stay has no room of the same type, up to this many shifted
+# stays are offered (days moved, in this order).
+alternatives:
+  shifts: [-1, 1, -2, 2]
+  max: 2
+
+# One scheduled job. `make schedule ARGS="--all"` prints the snippet.
+schedule:
+  main:
+    command: "tools/run.py --once"
+    cadence: "*/2 * * * *"     # every 2 minutes

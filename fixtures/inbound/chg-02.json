@@ -1,0 +1,14 @@
+{
+  "id": "chg-02",
+  "thread_id": "thread-02",
+  "message_id": "<chg-02@mail.example.com>",
+  "from": "elena.vasquez@example.com",
+  "from_name": "Elena Vasquez",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Cancel my stay",
+  "body": "Hi,\n\nI need to cancel my stay at the end of June (26 to 29). Something has come up at work. Please cancel it.\n\nElena",
+  "received_at": "2026-06-02T09:25:00-04:00",
+  "folder": "INBOX"
+}

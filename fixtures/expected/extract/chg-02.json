@@ -1,0 +1,14 @@
+{
+  "request_type": "cancellation",
+  "reservation_ref": "",
+  "guest_name": "Elena Vasquez",
+  "current_check_in": "2026-06-26",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "work",
+  "language": "en",
+  "confidence": 0.94
+}

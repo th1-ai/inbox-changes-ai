@@ -1,0 +1,14 @@
+{
+  "request_type": "late_checkout",
+  "reservation_ref": "MH-50177",
+  "guest_name": "Owen Pritchard",
+  "current_check_in": "",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "15:00",
+  "reason": "late flight on Sunday",
+  "language": "en",
+  "confidence": 0.92
+}

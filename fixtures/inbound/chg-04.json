@@ -1,0 +1,14 @@
+{
+  "id": "chg-04",
+  "thread_id": "thread-04",
+  "message_id": "<chg-04@mail.example.com>",
+  "from": "sofia.marin@example.com",
+  "from_name": "Sofia Marin",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Move my reservation by one day",
+  "body": "Hello, I booked through Booking.com for 20 to 22 June. Can you move it to 21 to 23 June? Thanks, Sofia Marin",
+  "received_at": "2026-06-02T10:05:00-04:00",
+  "folder": "INBOX"
+}

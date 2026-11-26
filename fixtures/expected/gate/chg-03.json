@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "late_checkout",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "asks for late checkout on an existing booking"
+  ]
+}

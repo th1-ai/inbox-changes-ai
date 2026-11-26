@@ -1,0 +1,39 @@
+# change-policy.yaml - your change and cancellation policy, as data.
+# Copy this file to knowledge/change-policy.yaml and edit it. The agent checks it
+# BEFORE it looks at availability or writes a word. No file, no run.
+#
+#   cp knowledge/change-policy.example.yaml knowledge/change-policy.yaml
+#
+# days_before = arrival date minus the date the email arrived, both in the hotel
+# time zone. "free_change_until_days: 2" means: free when 2 or more days remain.
+
+rate_plans:                 # matched on the reservation's rate_plan column
+  flexible:
+    free_change_until_days: 2
+    free_cancel_until_days: 2
+    late_fee: first_night   # outside the free window the fee is the first night
+  non_refundable:
+    changes: false          # no date or room changes
+    cancellation_refund: false
+  advance_purchase:
+    free_change_until_days: 14
+    change_fee: 25          # flat fee in the hotel currency, inside 14 days
+    free_cancel_until_days: null   # never free to cancel
+
+# Reservation sources handled through the OTA (matched ignoring case).
+ota_sources: [booking.com, expedia]
+ota_bookings: redirect      # redirect | human
+
+late_checkout:
+  free_until: "12:00"       # up to here: free, subject to the day
+  paid_until: "14:00"       # up to here: the fee below
+  fee: 30
+  later: human
+
+early_checkin:
+  free_from: "13:00"
+  paid_from: "10:00"
+  fee: 30
+  earlier: human
+
+name_change: allowed        # allowed | human

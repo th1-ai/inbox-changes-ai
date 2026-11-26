@@ -1,0 +1,14 @@
+{
+  "id": "chg-01",
+  "thread_id": "thread-01",
+  "message_id": "<chg-01@mail.example.com>",
+  "from": "priya.nair@example.com",
+  "from_name": "Priya Nair",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Change of dates, booking MH-48101",
+  "body": "Hello,\n\nWe have booking MH-48101 for 22 to 25 June (a family of four). Our plans moved and we would like to arrive two days later, 24 to 27 June, same room if possible.\n\nThank you,\nPriya Nair",
+  "received_at": "2026-06-02T09:10:00-04:00",
+  "folder": "INBOX"
+}

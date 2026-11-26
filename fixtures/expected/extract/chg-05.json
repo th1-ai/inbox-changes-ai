@@ -1,0 +1,14 @@
+{
+  "request_type": "date_change",
+  "reservation_ref": "",
+  "guest_name": "Marcus Oyelaran",
+  "current_check_in": "",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "add one night",
+  "language": "en",
+  "confidence": 0.9
+}

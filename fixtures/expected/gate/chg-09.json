@@ -1,0 +1,9 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "a new rate and availability question, not a change to a booking"
+  ]
+}

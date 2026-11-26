@@ -1,0 +1,5 @@
+[
+  {"id": "std", "name": "Standard Queen", "max_occupancy": 4, "count": 60, "rank": 1},
+  {"id": "dlx", "name": "Deluxe King", "max_occupancy": 3, "count": 40, "rank": 2},
+  {"id": "ste", "name": "Junior Suite", "max_occupancy": 4, "count": 20, "rank": 3}
+]

@@ -1,0 +1,14 @@
+{
+  "request_type": "cancellation",
+  "reservation_ref": "MH-49920",
+  "guest_name": "Hugh Bellamy",
+  "current_check_in": "",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "family illness; asks for a full refund as an exception on a non-refundable rate",
+  "language": "en",
+  "confidence": 0.95
+}

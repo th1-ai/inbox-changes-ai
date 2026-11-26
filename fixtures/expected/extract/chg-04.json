@@ -1,0 +1,14 @@
+{
+  "request_type": "date_change",
+  "reservation_ref": "",
+  "guest_name": "Sofia Marin",
+  "current_check_in": "2026-06-20",
+  "new_check_in": "2026-06-21",
+  "new_check_out": "2026-06-23",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "",
+  "language": "en",
+  "confidence": 0.94
+}

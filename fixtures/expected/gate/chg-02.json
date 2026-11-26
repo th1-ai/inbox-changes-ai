@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "cancellation",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "asks for cancellation on an existing booking"
+  ]
+}

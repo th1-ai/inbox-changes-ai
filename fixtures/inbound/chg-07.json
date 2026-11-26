@@ -1,0 +1,14 @@
+{
+  "id": "chg-07",
+  "thread_id": "thread-07",
+  "message_id": "<chg-07@mail.example.com>",
+  "from": "greta.lindqvist@example.com",
+  "from_name": "Greta Lindqvist",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Different dates for booking MH-48108",
+  "body": "Hello,\n\nCould we move our stay (2 to 5 July) to 16 to 19 July instead? Same Deluxe King room, please.\n\nBest wishes,\nGreta Lindqvist",
+  "received_at": "2026-06-02T11:20:00-04:00",
+  "folder": "INBOX"
+}

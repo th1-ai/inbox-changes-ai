@@ -1,0 +1,14 @@
+{
+  "request_type": "date_change",
+  "reservation_ref": "MH-48108",
+  "guest_name": "Greta Lindqvist",
+  "current_check_in": "2026-07-02",
+  "new_check_in": "2026-07-16",
+  "new_check_out": "2026-07-19",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "",
+  "language": "en",
+  "confidence": 0.94
+}

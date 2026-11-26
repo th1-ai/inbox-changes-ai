@@ -1,0 +1,14 @@
+{
+  "request_type": "early_checkin",
+  "reservation_ref": "",
+  "guest_name": "Carlos Mendoza",
+  "current_check_in": "2026-08-20",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "11:00",
+  "reason": "vuelo de la manana",
+  "language": "es",
+  "confidence": 0.94
+}

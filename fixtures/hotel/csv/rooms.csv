@@ -1,0 +1,4 @@
+id,name,max_occupancy,count,rank
+std,Standard Queen,4,60,1
+dlx,Deluxe King,3,40,2
+ste,Junior Suite,4,20,3

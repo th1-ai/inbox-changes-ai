@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "early_checkin",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "asks for early checkin on an existing booking"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "request_type": "other",
+  "reservation_ref": "",
+  "guest_name": "",
+  "current_check_in": "",
+  "new_check_in": "",
+  "new_check_out": "",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "",
+  "language": "en",
+  "confidence": 0.94
+}

@@ -1,0 +1,18 @@
+{
+  "id": "chg-08",
+  "thread_id": "thread-08",
+  "message_id": "<chg-08@mail.example.com>",
+  "from": "noreply@guest-mail.example.com",
+  "from_name": "",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Out of office: Re: your reservation",
+  "body": "I am out of the office until 9 June and will reply when I am back.",
+  "received_at": "2026-06-02T11:30:00-04:00",
+  "folder": "INBOX",
+  "headers": {
+    "Auto-Submitted": "auto-replied",
+    "Precedence": "bulk"
+  }
+}

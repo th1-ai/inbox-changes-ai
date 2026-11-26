@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_b08a7f1339abd0ee_1",
+  "dedup_key": "b08a7f1339abd0ee",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-06-02T13:12:04Z",
+  "updated_at": "2026-06-02T13:12:04Z",
+  "expires_at": "2026-06-02T17:12:04Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<chg-03@mail.example.com>",
+    "thread_id": "<chg-03@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "tom.brennan@example.com",
+    "from_name": "Tom Brennan",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Late check-out on 8 June?",
+    "received_at": "2026-06-02T09:40:00-04:00",
+    "language": "en",
+    "body_text": "Good morning,\n\nI check out on 8 June. My flight is in the evening. Could I keep the room until 1 pm?\n\nThanks,\nTom Brennan",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "changes",
+    "intent": "late_checkout",
+    "confidence": 0.93,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-06-02T13:12:04Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: late_checkout 0.93 -> changes"
+    }
+  ],
+  "result": null
+}

@@ -1,0 +1,14 @@
+{
+  "request_type": "date_change",
+  "reservation_ref": "MH-48213",
+  "guest_name": "Priya Nair",
+  "current_check_in": "2026-07-03",
+  "new_check_in": "2026-07-05",
+  "new_check_out": "2026-07-08",
+  "new_room_type": "",
+  "new_guest_name": "",
+  "time_wanted": "",
+  "reason": "flight moved",
+  "language": "en",
+  "confidence": 0.94
+}
